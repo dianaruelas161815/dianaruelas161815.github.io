@@ -314,16 +314,30 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "Diana Ruelas - Data Science Portfolio",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "title: “About Me” subtitle: “Business Analytics student | Data Visualization Analyst” —"
   },
   {
-    "objectID": "index.html#title-2-header",
-    "href": "index.html#title-2-header",
-    "title": "about me",
-    "section": "",
-    "text": "MarkDown Basics"
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "Diana Ruelas - Data Science Portfolio",
+    "section": "Welcome",
+    "text": "Welcome\nHi, I’m Diana Ruelas, a Business Analytics student at Brigham Young University–Idaho (graduating April 2027) with a minor in Business Finance and a certificate in Data Science.\nI turn data into clear, useful insights. I build Power BI dashboards and KPI reports for university decision-making, and as a GS Select Operations Analyst at Goldman Sachs I automated reporting with Excel and AI tools, cutting hours of manual work down to minutes."
+  },
+  {
+    "objectID": "index.html#what-i-work-with",
+    "href": "index.html#what-i-work-with",
+    "title": "Diana Ruelas - Data Science Portfolio",
+    "section": "What I work with",
+    "text": "What I work with\n\nData analysis: Python, SQL, Excel (Power Query, PivotTables, Macros), Alteryx\nBusiness intelligence: Power BI, DAX, Tableau"
+  },
+  {
+    "objectID": "index.html#connect-with-me",
+    "href": "index.html#connect-with-me",
+    "title": "Diana Ruelas - Data Science Portfolio",
+    "section": "Connect with me",
+    "text": "Connect with me\n\nMy Resume\nLinkedIn\nEmail\n\nMarkDown Basics"
   },
   {
     "objectID": "Machine_Learning/project2.html",
