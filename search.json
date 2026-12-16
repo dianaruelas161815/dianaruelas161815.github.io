@@ -1,0 +1,381 @@
+[
+  {
+    "objectID": "story_telling.html",
+    "href": "story_telling.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "story_telling.html#title-2-header",
+    "href": "story_telling.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Story Telling"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project2.html",
+    "href": "Story_Telling/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Diana Ruelas’s Resume",
+    "section": "",
+    "text": "Business Analytics student | Data Visualization Analyst | Power BI, Excel, Python, SQL\n\nrue23001@byui.edu | LinkedIn\n\n\n\nData Visualization Analyst at Brigham Young University–Idaho, building Power BI dashboards that support university decision-making.\n\n\nData visualization, dashboard design, KPI reporting, and process automation with Excel and AI tools.\n\n\n\nMarkets and investing, business intelligence, and data storytelling.\n\n\n\n\nExpected Apr 2027 Brigham Young University–Idaho, Rexburg, ID\n\nBachelor of Science in Business Analytics\nGPA 4.00 / 4.00 (Summa Cum Laude)\nMinor: Business Finance\nCertificates: Business Finance, TEFL, and Data Science\nScholarship: BYU-Idaho Grant 2024–2027 (Academic Excellence)\nSocieties: Corporate Finance, Women in Business\n\n\n\n\nOct 2025 - Present Data Visualization Analyst, Brigham Young University–Idaho\n\nBuilt 10+ interactive Power BI dashboards and multiple reports to support university decision-making\nCreated 50+ KPI cards using DAX measures to calculate and surface key performance metrics\nIntegrated SharePoint data into Power BI data models, keeping reports current\n\nJun 2026 - Aug 2026 GS Select Operations Analyst, Goldman Sachs\n\nDeveloped 2 interactive Excel dashboards (PivotTables, PivotCharts, slicers) to visualize Client Support team performance, cutting monthly reporting time by 92% (3 hours to 15 minutes)\nBuilt an AI chatbot connected to the company’s SOP library, reducing procedure lookup time from 3–5 minutes to under 1 minute\nStreamlined the Reg U tracker process with an XLOOKUP-based Excel tracker and an AI prompt, cutting preparation from 2.5 hours to under 5 minutes (~58 analyst hours saved per year)\nAnalyzed the customer satisfaction survey process and presented 3 improvement proposals that management adopted to raise client response rates\n\nJan 2025 - Dec 2025 Transfer Evaluation Analyst, Brigham Young University–Idaho\n\nCollaborated with a team of 11 to process an average of 850 transcripts monthly at a 96% accuracy rate\nAnalyzed transcripts from 100+ universities to determine course equivalences and credit applicability\nPartnered with 10 academic departments to resolve transfer credit discrepancies\nHandled 25 weekly domestic and international phone inquiries, improving student experience by 6%\n\nMar 2024 - Dec 2024 Career and Academic Advisor, Brigham Young University–Idaho\n\nGuided 200+ students per semester alongside 5 peer advisors, with 95% satisfaction and 90% goal success\nLed 3–5 daily advising appointments, connecting students with resources to improve degree progress\nCoordinated 300+ outreach calls per semester promoting registration deadlines and campus resources\n\n\n\n\nJan 2025 - Apr 2025 Co-Founder & Business Operations Lead, Big Dog Co (student-run venture, IBC Program)\n\nCo-founded a student-run business with a 14-member team, coordinating marketing, HR, and finance operations\nLed market analysis and branding as CMO, boosting product awareness by 21%\nRotated through finance, marketing, and operations, helping increase sales by 35%\nBuilt an Excel-based workforce tracker and ran weekly employee surveys, achieving 93% average satisfaction\n\n\n\n\n\nData Analysis: Excel (Power Query, PivotTables, Macros), Python, SQL, Alteryx\nBusiness Intelligence: Tableau, Power BI, DAX\nOther Tools: Microsoft Office Suite (Word, PowerPoint, Outlook), SharePoint\nSoft Skills: Cross-functional collaboration, attention to detail, analytical thinking, problem solving\n\n\n\n\n2025 Forage — Goldman Sachs Operations Job Simulation\nTEFL Certificate\n\n\n\nMarkets and investing, data visualization, culinary exploration, and traveling."
+  },
+  {
+    "objectID": "resume.html#currently",
+    "href": "resume.html#currently",
+    "title": "Diana Ruelas’s Resume",
+    "section": "",
+    "text": "Data Visualization Analyst at Brigham Young University–Idaho, building Power BI dashboards that support university decision-making.\n\n\nData visualization, dashboard design, KPI reporting, and process automation with Excel and AI tools.\n\n\n\nMarkets and investing, business intelligence, and data storytelling."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Diana Ruelas’s Resume",
+    "section": "",
+    "text": "Expected Apr 2027 Brigham Young University–Idaho, Rexburg, ID\n\nBachelor of Science in Business Analytics\nGPA 4.00 / 4.00 (Summa Cum Laude)\nMinor: Business Finance\nCertificates: Business Finance, TEFL, and Data Science\nScholarship: BYU-Idaho Grant 2024–2027 (Academic Excellence)\nSocieties: Corporate Finance, Women in Business"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Diana Ruelas’s Resume",
+    "section": "",
+    "text": "Oct 2025 - Present Data Visualization Analyst, Brigham Young University–Idaho\n\nBuilt 10+ interactive Power BI dashboards and multiple reports to support university decision-making\nCreated 50+ KPI cards using DAX measures to calculate and surface key performance metrics\nIntegrated SharePoint data into Power BI data models, keeping reports current\n\nJun 2026 - Aug 2026 GS Select Operations Analyst, Goldman Sachs\n\nDeveloped 2 interactive Excel dashboards (PivotTables, PivotCharts, slicers) to visualize Client Support team performance, cutting monthly reporting time by 92% (3 hours to 15 minutes)\nBuilt an AI chatbot connected to the company’s SOP library, reducing procedure lookup time from 3–5 minutes to under 1 minute\nStreamlined the Reg U tracker process with an XLOOKUP-based Excel tracker and an AI prompt, cutting preparation from 2.5 hours to under 5 minutes (~58 analyst hours saved per year)\nAnalyzed the customer satisfaction survey process and presented 3 improvement proposals that management adopted to raise client response rates\n\nJan 2025 - Dec 2025 Transfer Evaluation Analyst, Brigham Young University–Idaho\n\nCollaborated with a team of 11 to process an average of 850 transcripts monthly at a 96% accuracy rate\nAnalyzed transcripts from 100+ universities to determine course equivalences and credit applicability\nPartnered with 10 academic departments to resolve transfer credit discrepancies\nHandled 25 weekly domestic and international phone inquiries, improving student experience by 6%\n\nMar 2024 - Dec 2024 Career and Academic Advisor, Brigham Young University–Idaho\n\nGuided 200+ students per semester alongside 5 peer advisors, with 95% satisfaction and 90% goal success\nLed 3–5 daily advising appointments, connecting students with resources to improve degree progress\nCoordinated 300+ outreach calls per semester promoting registration deadlines and campus resources"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Diana Ruelas’s Resume",
+    "section": "",
+    "text": "Jan 2025 - Apr 2025 Co-Founder & Business Operations Lead, Big Dog Co (student-run venture, IBC Program)\n\nCo-founded a student-run business with a 14-member team, coordinating marketing, HR, and finance operations\nLed market analysis and branding as CMO, boosting product awareness by 21%\nRotated through finance, marketing, and operations, helping increase sales by 35%\nBuilt an Excel-based workforce tracker and ran weekly employee surveys, achieving 93% average satisfaction"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Diana Ruelas’s Resume",
+    "section": "",
+    "text": "Data Analysis: Excel (Power Query, PivotTables, Macros), Python, SQL, Alteryx\nBusiness Intelligence: Tableau, Power BI, DAX\nOther Tools: Microsoft Office Suite (Word, PowerPoint, Outlook), SharePoint\nSoft Skills: Cross-functional collaboration, attention to detail, analytical thinking, problem solving"
+  },
+  {
+    "objectID": "resume.html#certifications",
+    "href": "resume.html#certifications",
+    "title": "Diana Ruelas’s Resume",
+    "section": "",
+    "text": "2025 Forage — Goldman Sachs Operations Job Simulation\nTEFL Certificate"
+  },
+  {
+    "objectID": "resume.html#interests",
+    "href": "resume.html#interests",
+    "title": "Diana Ruelas’s Resume",
+    "section": "",
+    "text": "Markets and investing, data visualization, culinary exploration, and traveling."
+  },
+  {
+    "objectID": "Machine_Learning/project3.html",
+    "href": "Machine_Learning/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Machine_Learning/project1.html",
+    "href": "Machine_Learning/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "full_stack.html",
+    "href": "full_stack.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Full Stack"
+    ]
+  },
+  {
+    "objectID": "full_stack.html#title-2-header",
+    "href": "full_stack.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Full Stack"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project1.html",
+    "href": "Full_Stack/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "competition.html",
+    "href": "competition.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Competitions",
+      "Competition"
+    ]
+  },
+  {
+    "objectID": "competition.html#title-2-header",
+    "href": "competition.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Competitions",
+      "Competition"
+    ]
+  },
+  {
+    "objectID": "Competition/project2.html",
+    "href": "Competition/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competitions",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project3.html",
+    "href": "Cleansing_Projects/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project1.html",
+    "href": "Cleansing_Projects/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project2.html",
+    "href": "Cleansing_Exploration/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "cleansing.html",
+    "href": "cleansing.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Cleansing"
+    ]
+  },
+  {
+    "objectID": "cleansing.html#title-2-header",
+    "href": "cleansing.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Cleansing"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project1.html",
+    "href": "Cleansing_Exploration/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Exploration/project3.html",
+    "href": "Cleansing_Exploration/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Exploration",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "Cleansing_Projects/project2.html",
+    "href": "Cleansing_Projects/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Data Cleansing",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "Competition/project1.html",
+    "href": "Competition/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competitions",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Competition/project3.html",
+    "href": "Competition/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Competitions",
+      "Project 3"
+    ]
+  },
+  {
+    "objectID": "exploration.html",
+    "href": "exploration.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "exploration.html#title-2-header",
+    "href": "exploration.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Data Exploration"
+    ]
+  },
+  {
+    "objectID": "Full_Stack/project2.html",
+    "href": "Full_Stack/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Full Stack",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics"
+  },
+  {
+    "objectID": "index.html#title-2-header",
+    "href": "index.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics"
+  },
+  {
+    "objectID": "Machine_Learning/project2.html",
+    "href": "Machine_Learning/project2.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Machine Learning",
+      "Project 2"
+    ]
+  },
+  {
+    "objectID": "ml.html",
+    "href": "ml.html",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Machine Learning"
+    ]
+  },
+  {
+    "objectID": "ml.html#title-2-header",
+    "href": "ml.html#title-2-header",
+    "title": "about me",
+    "section": "",
+    "text": "MarkDown Basics",
+    "crumbs": [
+      "Machine Learning"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project1.html",
+    "href": "Story_Telling/project1.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 1"
+    ]
+  },
+  {
+    "objectID": "Story_Telling/project3.html",
+    "href": "Story_Telling/project3.html",
+    "title": "Client Report - [Insert Project Title]",
+    "section": "",
+    "text": "Paste in a template\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Story Telling",
+      "Project 3"
+    ]
+  }
+]
