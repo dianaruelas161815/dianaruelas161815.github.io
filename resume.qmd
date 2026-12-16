@@ -1,88 +1,105 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Diana Ruelas's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Diana Ruelas
+Business Analytics student | Data Visualization Analyst | Power BI, Excel, Python, SQL
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:rue23001@byui.edu">rue23001@byui.edu</a>
+| <a href="https://www.linkedin.com/in/diana-ruelas">LinkedIn</a>
 </div>
 
 
 ## Currently
 
-Standing on the shoulders of giants
+Data Visualization Analyst at Brigham Young University–Idaho, building Power BI dashboards that support university decision-making.
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
+Data visualization, dashboard design, KPI reporting, and process automation with Excel and AI tools.
 
 ### Research interests
 
-Cooling, power series, optics, alchemy, planetary motions, apples.
+Markets and investing, business intelligence, and data storytelling.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected Apr 2027`
+__Brigham Young University–Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- Bachelor of Science in Business Analytics
+- GPA 4.00 / 4.00 (Summa Cum Laude)
+- Minor: Business Finance
+- Certificates: Business Finance, TEFL, and Data Science
+- Scholarship: BYU-Idaho Grant 2024–2027 (Academic Excellence)
+- Societies: Corporate Finance, Women in Business
 
 
+## Experience
 
-## Awards
+`Oct 2025 - Present`
+__Data Visualization Analyst__, Brigham Young University–Idaho
 
-`2012`
-President, *Royal Society*, London, UK
+- Built 10+ interactive Power BI dashboards and multiple reports to support university decision-making
+- Created 50+ KPI cards using DAX measures to calculate and surface key performance metrics
+- Integrated SharePoint data into Power BI data models, keeping reports current
 
-Associate, *French Academy of Science*, Paris, France
+`Jun 2026 - Aug 2026`
+__GS Select Operations Analyst__, Goldman Sachs
 
+- Developed 2 interactive Excel dashboards (PivotTables, PivotCharts, slicers) to visualize Client Support team performance, cutting monthly reporting time by 92% (3 hours to 15 minutes)
+- Built an AI chatbot connected to the company's SOP library, reducing procedure lookup time from 3–5 minutes to under 1 minute
+- Streamlined the Reg U tracker process with an XLOOKUP-based Excel tracker and an AI prompt, cutting preparation from 2.5 hours to under 5 minutes (~58 analyst hours saved per year)
+- Analyzed the customer satisfaction survey process and presented 3 improvement proposals that management adopted to raise client response rates
 
+`Jan 2025 - Dec 2025`
+__Transfer Evaluation Analyst__, Brigham Young University–Idaho
 
-## Publications
+- Collaborated with a team of 11 to process an average of 850 transcripts monthly at a 96% accuracy rate
+- Analyzed transcripts from 100+ universities to determine course equivalences and credit applicability
+- Partnered with 10 academic departments to resolve transfer credit discrepancies
+- Handled 25 weekly domestic and international phone inquiries, improving student experience by 6%
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+`Mar 2024 - Dec 2024`
+__Career and Academic Advisor__, Brigham Young University–Idaho
 
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+- Guided 200+ students per semester alongside 5 peer advisors, with 95% satisfaction and 90% goal success
+- Led 3–5 daily advising appointments, connecting students with resources to improve degree progress
+- Coordinated 300+ outreach calls per semester promoting registration deadlines and campus resources
 
 
+## Projects
+
+`Jan 2025 - Apr 2025`
+__Co-Founder & Business Operations Lead__, Big Dog Co (student-run venture, IBC Program)
+
+- Co-founded a student-run business with a 14-member team, coordinating marketing, HR, and finance operations
+- Led market analysis and branding as CMO, boosting product awareness by 21%
+- Rotated through finance, marketing, and operations, helping increase sales by 35%
+- Built an Excel-based workforce tracker and ran weekly employee surveys, achieving 93% average satisfaction
+
+
+## Skills
+
+- __Data Analysis:__ Excel (Power Query, PivotTables, Macros), Python, SQL, Alteryx
+- __Business Intelligence:__ Tableau, Power BI, DAX
+- __Other Tools:__ Microsoft Office Suite (Word, PowerPoint, Outlook), SharePoint
+- __Soft Skills:__ Cross-functional collaboration, attention to detail, analytical thinking, problem solving
+
+
+## Certifications
+
+`2025`
+Forage — Goldman Sachs Operations Job Simulation
+
+TEFL Certificate
+
+
+## Interests
+
+Markets and investing, data visualization, culinary exploration, and traveling.
 
 <!-- ### Footer
 
